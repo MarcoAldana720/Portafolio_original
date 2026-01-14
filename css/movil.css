@@ -1,0 +1,474 @@
+:root {
+  --primary-color: #A3D7FF;
+  --secondary-color: #FFFFFF;
+  --tertiary-color: #FAFAFA ;
+  --quaternary-color: #1E90FF;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  /* STYLE OF HEADER */
+  .menu {
+    padding: 15px 40px;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+  .menu_toggle {
+    display: block;
+  }
+
+  .nav_menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    transition: left 0.5s ease-in-out;
+    /* margin-top: 96px; */
+    margin-top: 86px;
+  }
+
+  .nav_menu.scrolled-menu {
+    background-color: var(--quaternary-color);
+  }
+
+  .nav_menu ul {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nav_menu ul li {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+  }
+
+  .nav_menu ul li a {
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+  }
+
+  .nav_menu ul li:hover {
+    border-bottom: 2px var(--secondary-color) dotted;
+  }
+
+  .nav_menu ul li a:hover {
+    color: var(--secondary-color);
+  }
+
+  .nav_menu.active {
+    left: 0;
+  }
+
+  /* STYLE FOR THE MENU OF PORTAFOLIO */
+  .menu_2 {
+    padding: 15px 40px;
+  }
+
+  .menu_toggle_2 {
+    display: block;
+  }
+
+  .nav_menu_2 {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--quaternary-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    transition: left 0.5s ease-in-out;
+    margin-top: 86px;
+  }
+
+  .nav_menu_2.active {
+    left: 0;
+  }
+
+  .nav_menu_2 ul {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nav_menu_2 ul li {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+  }
+
+  .nav_menu_2 ul li a {
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+  }
+
+  .nav_menu_2 ul li:hover {
+    border-bottom: 2px var(--secondary-color) dotted;
+  }
+
+  /* STYLE FOR THE CONTENT GENERALS */
+  .content_profile, .content_knowledge, .content_skills {
+    padding: 110px 40px 40px 40px;
+  }
+
+  .content_contact {
+    padding: 110px 40px 70px 40px;
+  }
+
+  .content_present {
+    padding: 130px 40px 40px 40px;
+  }
+
+  .title_present {
+    width: 100%;
+  }
+
+  .info_present h1 {
+    font-size: 24px;
+  }
+
+  .info_present p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  /* STYLE FOR THE CONTENT SKILLS */
+  .skills_center {
+    gap: 20px;
+  }
+
+  /* STYLE FOR THE CONTENT KNOWLEDGE */
+  .knowledge {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .knowledge article {
+    flex: 1 1 48%;
+    max-width: 48%;
+    min-width: 300px;
+  }
+
+  /* STYLE FOR THE TITLE OF PORTAFOLIO */
+  .title_portafolio {
+    padding: 30px 40px;
+    margin-top: 86px;
+  }
+
+  .wrapper {
+    padding: 40px;
+  }
+
+  .box .content {
+    padding: 25px 0 0 0;
+  }
+
+  .box input[type="radio"]:checked + label + .content {
+    justify-content: space-between;
+  }
+
+  .box .content figure .wrapper_description {
+    right: 0;
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+  /* STYLE OF HEADER */
+  .menu {
+    padding: 15px 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+
+  .menu_toggle {
+    display: block;
+  }
+
+  .nav_menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    transition: left 0.5s ease-in-out;
+    margin-top: 86px;
+  }
+
+  .nav_menu.scrolled-menu {
+    background-color: var(--quaternary-color);
+  }
+
+  .nav_menu ul {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nav_menu ul li {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+  }
+
+  .nav_menu ul li a {
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+  }
+
+  .nav_menu ul li:hover {
+    border-bottom: 2px var(--secondary-color) dotted;
+  }
+
+  .nav_menu ul li a:hover {
+    color: var(--secondary-color);
+  }
+
+  .nav_menu.active {
+    left: 0;
+  }
+
+  /* STYLE FOR THE MENU OF PORTAFOLIO */
+  .menu_2 {
+    padding: 15px 20px;
+  }
+
+  .menu_toggle_2 {
+    display: block;
+  }
+
+  .nav_menu_2 {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--quaternary-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    transition: left 0.5s ease-in-out;
+    margin-top: 86px;
+  }
+
+  .nav_menu_2.active {
+    left: 0;
+  }
+
+  .nav_menu_2 ul {
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nav_menu_2 ul li {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+  }
+
+  .nav_menu_2 ul li a {
+    display: block;
+    padding: 20px 0;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+  }
+
+  .nav_menu_2 ul li:hover {
+    border-bottom: 2px var(--secondary-color) dotted;
+  }
+
+  /* STYLE FOR THE CONTENT OF GENERALS */
+  .content_present {
+    padding: 130px 20px 20px 20px;
+  }
+
+  .content_profile, .content_knowledge, .content_skills {
+    padding: 110px 20px 0  20px;
+  }
+
+  .content_contact {
+    padding: 110px 20px 30px 20px;
+  }
+
+  .title_present {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .present_info {
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .present_img {
+    max-width: 100%;
+    width: 280px;
+  }
+
+  .present_img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .info_present h1 {
+    font-size: 24px;
+  }
+
+  .skills_center {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .skills_left, .skills_right {
+    width: 100%;
+    gap: 20px;
+  }
+
+  /* STYLE FOR THE CONTENT OF KNOWLEDGE */
+  .knowledge {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .knowledge article {
+    flex: 1 1 100%;
+    max-width: 100%;
+    min-width: 100%;
+  }
+
+  /* STYLE FOR THE CONTENT OF CONTACT */
+  .contact_left {
+    width: 100%;
+  }
+
+  .contact_left button {
+    width: 100%;
+    margin: auto;
+  }
+
+  .contact_right {
+    display: none;
+  }
+
+  /* STYLE FOR THE FOOTER */
+  .content_footer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  /* STYLE FOR THE TITLE */
+  .title_portafolio {
+    padding: 20px;
+    margin-top: 86px;
+  }
+
+  /* STYLE FOR THE CONTENT OF TABS */
+  .wrapper {
+    padding: 30px 20px;
+  }
+
+  .box .content {
+    display: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px 0 15px 0;
+  }
+
+  .box .content a {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .box .content, .box label {
+    order: initial;
+  }
+
+  .box label {
+    width: 100%;
+    margin: 10px 0 0 0;
+    padding: 16px 90px;
+  }
+
+  .box label:first-of-type {
+    margin: 0;
+  }
+
+  .box .content figure {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .box .content figure .wrapper_description {
+    right: 0;
+    opacity: 1;
+  }
+
+  .box input[type="radio"]:checked + label + .content {
+    gap: 25px;
+  }
+
+  .form_login {
+    padding: 15px;
+  }
+
+  .form_login form button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  .g-recaptcha {
+    transform: scale(0.85);
+  }
+}
